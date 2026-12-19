@@ -4,11 +4,47 @@
     <string name="search_hint">Deutsch or English</string>
     <string name="clear">Clear</string>
     <string name="about">About</string>
+    <string name="favourites_button">Favourites</string>
+    <string name="menu_button">Menu</string>
     <string name="close">Close</string>
     <string name="preparing">Preparing the dictionary…</string>
     <string name="prepare_failed">Couldn\'t prepare the dictionary. Free up some storage, then open the app again.</string>
     <string name="intro">Type a word in German or English.\n\nInflected forms work too: try “ging”, “Häusern” or “fing an”.</string>
+    <string name="recent">Recent</string>
+    <string name="clear_recent">Clear recent words</string>
+    <string name="clear_recent_question">Clear all recent words?</string>
+    <string name="recent_hint">Long-press a word to delete it.</string>
+    <string name="delete">Delete</string>
     <string name="no_results">No entries for “%1$s”.</string>
+    <string name="did_you_mean">No entries for “%1$s”. Did you mean:</string>
+    <string name="listen">Voice search: tap for German, long-press for English</string>
+    <string name="listen_german">Speak German</string>
+    <string name="listen_english">Speak English</string>
+    <string name="favourites">Favourites</string>
+    <string name="no_favourites">No favourites yet.\n\nOpen an entry and tap ☆ to save it here.</string>
+    <string name="sort_label">Sort: %1$s ▾</string>
+    <string name="filter_label">Show: %1$s ▾</string>
+    <string-array name="sorts">
+        <item>Newest</item>
+        <item>Most viewed</item>
+        <item>A–Z</item>
+    </string-array>
+    <string-array name="filters">
+        <item>All</item>
+        <item>Nouns</item>
+        <item>Verbs</item>
+        <item>Adjectives</item>
+    </string-array>
+    <string name="no_such_favourites">No favourites of this kind.</string>
+    <string name="favourites_footer">Long-press a favourite to delete it.</string>
+    <string name="favourites_subject">Wörterbuch favourites</string>
+    <string name="share">Share</string>
+    <string name="share_favourites">Share favourites</string>
+    <string name="cancel">Cancel</string>
+    <string name="pronounce">Pronounce</string>
+    <string name="add_favourite">Add to favourites</string>
+    <string name="unfavourite">Remove from favourites</string>
+    <string name="forms">Forms</string>
     <string name="form_of">%1$s — %2$s of %3$s</string>
     <string name="about_text">Dictionary: Ding German–English, version %1$s (%2$s entries). © Frank Richter, 1995–2026. GNU General Public License, version 2 or later. https://dict.zero-g.net/\n\nInflected forms (%3$s): Wiktionary, by way of Kaikki.org. Creative Commons Attribution-ShareAlike 4.0. https://kaikki.org/</string>
 </resources>

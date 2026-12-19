@@ -11,9 +11,9 @@
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingStart="12dp"
-        android:paddingTop="8dp"
+        android:paddingTop="12dp"
         android:paddingEnd="4dp"
-        android:paddingBottom="4dp">
+        android:paddingBottom="8dp">
 
         <EditText
             android:id="@+id/input"
@@ -25,9 +25,19 @@
             android:importantForAutofill="no"
             android:inputType="text"
             android:maxLines="1"
-            android:minHeight="48dp"
+            android:minHeight="56dp"
             android:textColor="@color/fg"
-            android:textSize="20sp" />
+            android:textSize="22sp" />
+
+        <!-- Shown instead of ✕ while the box is empty, if there is a speech recogniser. -->
+        <ImageButton
+            android:id="@+id/mic"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/listen"
+            android:src="@drawable/ic_mic"
+            android:visibility="gone" />
 
         <Button
             android:id="@+id/clear"
@@ -38,16 +48,6 @@
             android:text="✕"
             android:textColor="@color/fg_muted"
             android:textSize="18sp" />
-
-        <Button
-            android:id="@+id/about"
-            style="?android:attr/borderlessButtonStyle"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:contentDescription="@string/about"
-            android:text="ⓘ"
-            android:textColor="@color/fg_muted"
-            android:textSize="20sp" />
     </LinearLayout>
 
     <FrameLayout
@@ -72,5 +72,49 @@
             android:padding="32dp"
             android:textColor="@color/fg_muted"
             android:textSize="16sp" />
+
+        <include
+            android:id="@+id/entry"
+            layout="@layout/entry"
+            android:visibility="gone" />
     </FrameLayout>
+
+    <!-- Kept out of the search row, which has only the box and its mic or ✕. -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/bg_raised" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/favourites"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:text="@string/favourites_button"
+            android:textAllCaps="false"
+            android:textColor="@color/fg_muted"
+            android:textSize="15sp" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@color/bg_raised" />
+
+        <Button
+            android:id="@+id/menu"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:text="@string/menu_button"
+            android:textAllCaps="false"
+            android:textColor="@color/fg_muted"
+            android:textSize="15sp" />
+    </LinearLayout>
 </LinearLayout>

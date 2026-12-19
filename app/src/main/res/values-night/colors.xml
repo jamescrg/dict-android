@@ -9,4 +9,7 @@
     <color name="fg_muted">#928374</color>
     <color name="accent">#FABD2F</color>
     <color name="lemma">#FE8019</color>
+    <color name="masculine">#83A598</color>
+    <color name="feminine">#D3869B</color>
+    <color name="neuter">#B8BB26</color>
 </resources>

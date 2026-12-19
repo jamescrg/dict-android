@@ -10,6 +10,12 @@
     <color name="accent">#B57614</color>
     <color name="lemma">#AF3A03</color>
 
+    <!-- Noun genders: der blue, die purple, das green. The green is a little darker than
+         Gruvbox's so that it stays readable on bg_raised. -->
+    <color name="masculine">#076678</color>
+    <color name="feminine">#8F3F71</color>
+    <color name="neuter">#625E0B</color>
+
     <!-- The launcher icon is the same in both modes. -->
     <color name="icon_background">#282828</color>
 </resources>
